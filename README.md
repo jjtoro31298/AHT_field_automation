@@ -38,7 +38,7 @@ The geodatabases are **not included**: they are restricted-use and/or very large
 
 ### Notes
 - Developed for the Agrology Subdirectorate workflow.
-- Author: *[Your name]* · Contact: *[email / LinkedIn / ORCID]*
+- Author: *Juan José Toro Yepes* · Contact: *juantoro31296@gmail.com*
 
 ---
 
@@ -75,4 +75,4 @@ Las geodatabases **no se incluyen**: son de uso restringido y/o muy pesadas. Las
 
 ### Notas
 - Desarrollada para el flujo de trabajo de la Subdirección de Agrología.
-- Autor: *[Tu nombre]* · Contacto: *[correo / LinkedIn / ORCID]*
+- Autor: *Juan José Toro Yepes* · Contacto: *juantoro31296@gmail.com*
