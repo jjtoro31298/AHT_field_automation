@@ -60,7 +60,6 @@ Diligenciar esos atributos a mano para cada polígono es lento y propenso a erro
 ```
 ├── src/
 │   └── Automatizacion_AHT_Agrologia.py   # herramienta de script de ArcGIS
-├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
