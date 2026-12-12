@@ -29,15 +29,15 @@ Filling those attributes by hand for every polygon is slow and error-prone. This
 
 ### Requirements and usage
 - ArcGIS Pro or ArcGIS Desktop 10.x (provides `arcpy`).
-- A file geodatabase containing the `AREA_HOMOGENEA_TIERRA` feature class, an `AHT` feature dataset, and the expected coded-value domains (see `DOMAIN_CONFIG` in the script).
+- A file geodatabase containing the `AREA_HOMOGENEA_TIERRA` feature class, an `AHT` feature dataset, and the expected coded-value domains (their names are listed in the script, in the section `#Dominios a cambiar`).
 - Add `src/Automatizacion_AHT_Agrologia.py` as a script tool in a toolbox with two parameters: (0) geodatabase, (1) feature class (must be inside that geodatabase). Run it from ArcGIS.
 - Output: `AHT/AREA_HOMOGENEA_TIERRA_filled`, with the same number of records as the input.
 
 ### Data availability
-The geodatabases are **not included**: they are restricted-use and/or very large. The expected inputs are documented above and in `DOMAIN_CONFIG`.
+The geodatabases are **not included**: they are restricted-use and/or very large. The expected inputs are documented above and in the domain names listed in the script.
 
 ### Notes
-- Developed for the Agrology Subdirectorate workflow.
+- Developed for the IGAC's Agrology Subdirectorate workflow.
 - Author: *Juan José Toro Yepes* · Contact: *juantoro31296@gmail.com*
 
 ---
@@ -66,13 +66,13 @@ Diligenciar esos atributos a mano para cada polígono es lento y propenso a erro
 
 ### Requisitos y uso
 - ArcGIS Pro o ArcGIS Desktop 10.x (incluye `arcpy`).
-- Una GDB de archivos con la clase de entidad `AREA_HOMOGENEA_TIERRA`, un dataset `AHT` y los dominios esperados (ver `DOMAIN_CONFIG` en el script).
+- Una GDB de archivos con la clase de entidad `AREA_HOMOGENEA_TIERRA`, un dataset `AHT` y los dominios esperados (sus nombres están en el script, en la sección `#Dominios a cambiar`).
 - Agregar `src/Automatizacion_AHT_Agrologia.py` como herramienta de script en una toolbox con dos parámetros: (0) geodatabase, (1) clase de entidad (debe estar dentro de esa GDB). Ejecutarla desde ArcGIS.
 - Resultado: `AHT/AREA_HOMOGENEA_TIERRA_filled`, con el mismo número de registros que la entrada.
 
 ### Disponibilidad de datos
-Las geodatabases **no se incluyen**: son de uso restringido y/o muy pesadas. Las entradas esperadas están descritas arriba y en `DOMAIN_CONFIG`.
+Las geodatabases **no se incluyen**: son de uso restringido y/o muy pesadas. Las entradas esperadas están descritas arriba y en los nombres de dominio indicados en el script.
 
 ### Notas
-- Desarrollada para el flujo de trabajo de la Subdirección de Agrología.
+- Desarrollada para el flujo de trabajo de la Subdirección de Agrología del IGAC.
 - Autor: *Juan José Toro Yepes* · Contacto: *juantoro31296@gmail.com*
