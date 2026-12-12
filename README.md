@@ -22,7 +22,6 @@ Filling those attributes by hand for every polygon is slow and error-prone. This
 ```
 ├── src/
 │   └── Automatizacion_AHT_Agrologia.py   # ArcGIS script tool
-├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
