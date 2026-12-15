@@ -37,7 +37,6 @@ Filling those attributes by hand for every polygon is slow and error-prone. This
 The geodatabases are **not included**: they are restricted-use and/or very large. The expected inputs are documented above and in the domain names listed in the script.
 
 ### Notes
-- Developed for the IGAC's Agrology Subdirectorate workflow.
 - Author: *Juan José Toro Yepes* · Contact: *juantoro31296@gmail.com*
 
 ---
@@ -74,5 +73,4 @@ Diligenciar esos atributos a mano para cada polígono es lento y propenso a erro
 Las geodatabases **no se incluyen**: son de uso restringido y/o muy pesadas. Las entradas esperadas están descritas arriba y en los nombres de dominio indicados en el script.
 
 ### Notas
-- Desarrollada para el flujo de trabajo de la Subdirección de Agrología del IGAC.
 - Autor: *Juan José Toro Yepes* · Contacto: *juantoro31296@gmail.com*
